@@ -1,7 +1,54 @@
 {
- "updated": "2026-11-28T02:16:50Z",
+ "updated": "2026-11-29T02:17:12Z",
  "min_version": 7,
  "days": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "type": "photo",
+     "file": "photo1-morning-joint-stiffness-english.png",
+     "title": "Morning joint stiffness english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/photo1-morning-joint-stiffness-english.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/photo1-morning-joint-stiffness-english.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo2-stomach-ulcer-hindi.png",
+     "title": "Stomach ulcer hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/photo2-stomach-ulcer-hindi.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/photo2-stomach-ulcer-hindi.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo3-tb-treatment-gujarati.png",
+     "title": "Tb treatment gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/photo3-tb-treatment-gujarati.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/photo3-tb-treatment-gujarati.png"
+    },
+    {
+     "type": "video",
+     "file": "video1-wrist-injury-english.mp4",
+     "title": "Wrist injury english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/video1-wrist-injury-english.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/video1-wrist-injury-english.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video2-clothes-on-fire-hindi.mp4",
+     "title": "Clothes on fire hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/video2-clothes-on-fire-hindi.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/video2-clothes-on-fire-hindi.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video3-steam-burns-gujarati.mp4",
+     "title": "Steam burns gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/video3-steam-burns-gujarati.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-29/video3-steam-burns-gujarati.thumb.jpg"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "items": [
