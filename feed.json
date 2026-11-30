@@ -1,7 +1,54 @@
 {
- "updated": "2026-11-29T02:17:12Z",
+ "updated": "2026-11-30T02:17:47Z",
  "min_version": 7,
  "days": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "type": "photo",
+     "file": "photo1-hiv-testing-english.png",
+     "title": "Hiv testing english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/photo1-hiv-testing-english.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/photo1-hiv-testing-english.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo2-sugar-in-pregnancy-hindi.png",
+     "title": "Sugar in pregnancy hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/photo2-sugar-in-pregnancy-hindi.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/photo2-sugar-in-pregnancy-hindi.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo3-winter-pollution-gujarati.png",
+     "title": "Winter pollution gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/photo3-winter-pollution-gujarati.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/photo3-winter-pollution-gujarati.png"
+    },
+    {
+     "type": "video",
+     "file": "video1-checking-fever-english.mp4",
+     "title": "Checking fever english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/video1-checking-fever-english.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/video1-checking-fever-english.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video2-stitches-care-hindi.mp4",
+     "title": "Stitches care hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/video2-stitches-care-hindi.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/video2-stitches-care-hindi.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video3-centipede-bite-gujarati.mp4",
+     "title": "Centipede bite gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/video3-centipede-bite-gujarati.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-11-30/video3-centipede-bite-gujarati.thumb.jpg"
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "items": [
