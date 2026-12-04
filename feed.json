@@ -1,7 +1,54 @@
 {
- "updated": "2026-12-03T02:16:39Z",
+ "updated": "2026-12-04T02:16:32Z",
  "min_version": 7,
  "days": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "type": "photo",
+     "file": "photo1-vitamin-b12-english.png",
+     "title": "Vitamin b12 english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/photo1-vitamin-b12-english.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/photo1-vitamin-b12-english.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo2-menopause-hindi.png",
+     "title": "Menopause hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/photo2-menopause-hindi.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/photo2-menopause-hindi.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo3-memory-loss-gujarati.png",
+     "title": "Memory loss gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/photo3-memory-loss-gujarati.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/photo3-memory-loss-gujarati.png"
+    },
+    {
+     "type": "video",
+     "file": "video1-taking-medicines-on-time-english.mp4",
+     "title": "Taking medicines on time english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/video1-taking-medicines-on-time-english.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/video1-taking-medicines-on-time-english.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video2-sitting-long-hours-hindi.mp4",
+     "title": "Sitting long hours hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/video2-sitting-long-hours-hindi.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/video2-sitting-long-hours-hindi.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video3-jammed-finger-gujarati.mp4",
+     "title": "Jammed finger gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/video3-jammed-finger-gujarati.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-04/video3-jammed-finger-gujarati.thumb.jpg"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "items": [
