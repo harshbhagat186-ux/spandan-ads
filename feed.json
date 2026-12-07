@@ -1,7 +1,54 @@
 {
- "updated": "2026-12-06T02:17:00Z",
+ "updated": "2026-12-07T02:16:54Z",
  "min_version": 7,
  "days": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "type": "photo",
+     "file": "photo1-underactive-thyroid-english.png",
+     "title": "Underactive thyroid english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/photo1-underactive-thyroid-english.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/photo1-underactive-thyroid-english.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo2-bad-breath-hindi.png",
+     "title": "Bad breath hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/photo2-bad-breath-hindi.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/photo2-bad-breath-hindi.png"
+    },
+    {
+     "type": "photo",
+     "file": "photo3-hair-fall-gujarati.png",
+     "title": "Hair fall gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/photo3-hair-fall-gujarati.png",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/photo3-hair-fall-gujarati.png"
+    },
+    {
+     "type": "video",
+     "file": "video1-splinter-english.mp4",
+     "title": "Splinter english",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/video1-splinter-english.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/video1-splinter-english.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video2-ear-piercing-care-hindi.mp4",
+     "title": "Ear piercing care hindi",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/video2-ear-piercing-care-hindi.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/video2-ear-piercing-care-hindi.thumb.jpg"
+    },
+    {
+     "type": "video",
+     "file": "video3-glass-cut-foot-gujarati.mp4",
+     "title": "Glass cut foot gujarati",
+     "url": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/video3-glass-cut-foot-gujarati.mp4",
+     "thumb": "https://github.com/harshbhagat186-ux/spandan-ads/releases/download/2026-12-07/video3-glass-cut-foot-gujarati.thumb.jpg"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "items": [
